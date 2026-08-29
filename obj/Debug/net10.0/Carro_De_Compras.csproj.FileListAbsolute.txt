@@ -1,0 +1,15 @@
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\bin\Debug\net10.0\Carro_De_Compras.exe
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\bin\Debug\net10.0\Carro_De_Compras.deps.json
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\bin\Debug\net10.0\Carro_De_Compras.runtimeconfig.json
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\bin\Debug\net10.0\Carro_De_Compras.dll
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\bin\Debug\net10.0\Carro_De_Compras.pdb
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.AssemblyInfoInputs.cache
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.AssemblyInfo.cs
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.csproj.CoreCompileInputs.cache
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.sourcelink.json
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.dll
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\refint\Carro_De_Compras.dll
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.pdb
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\Carro_De_Compras.genruntimeconfig.cache
+C:\Users\adria\OneDrive\Documentos\GitHub\Carro_De_Compras\obj\Debug\net10.0\ref\Carro_De_Compras.dll
