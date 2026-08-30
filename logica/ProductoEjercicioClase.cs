@@ -7,7 +7,7 @@ namespace Carrito.logica
         public string strNombre { get; set; }
         public string strCodigo { get; set; }
 
-//contructor
+        // Constructor
         public Producto(string strNombre, double dbiPrecio, string strCodigo, int intStock)
         {
             this.strNombre = strNombre;
@@ -15,15 +15,19 @@ namespace Carrito.logica
             this.strCodigo = strCodigo;
             this.intStock = intStock;
         }
-        public bool verificarStok(int intCantidad)
+
+        // Método corregido con su nombre correcto y llave en línea aparte
+        public bool verificarStock(int intCantidad)
         {
-            return intCantidad >0 && this.intStock >= intCantidad;}
+            return intCantidad > 0 && this.intStock >= intCantidad;
+        }
+
         public void descontarStock(int intCantidad)
         {
-            if (verificarStok(intCantidad))
+            if (verificarStock(intCantidad))
             {
                 this.intStock -= intCantidad;
             }
         }
-        
     }
+}

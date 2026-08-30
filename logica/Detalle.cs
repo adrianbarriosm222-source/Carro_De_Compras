@@ -1,3 +1,4 @@
+using System;
 using System.Diagnostics.Contracts;
 
 namespace Carrito.logico
@@ -6,20 +7,27 @@ namespace Carrito.logico
     {
         public Producto objproducto { get; set; }
         public int intCantidad { get; set; }
-        {
-        //contructor
+
+        // Constructor
         public Detalle(Producto objproducto, int intCantidad)
-            {
-                this.objproducto = objproducto;
-                this.intCantidad = intCantidad;
-            }
+        {
+            this.objproducto = objproducto;
+            this.intCantidad = intCantidad;
+        }
+
         public double calcularSubtotal()
+        {
+            if (objproducto == null)
             {
-                if(objproducto==null)
-                {
-                    return 0.0;
-                }
-                return objproducto.dbiPrecio * intCantidad; }
-            public void mostrar Detalle () {
-                double dbiSubtotal = calcular Subtotal ();
-                Console.writeline ($ "{objproducto.strNombre} {dbiSubtotal}"); }} 
+                return 0.0;
+            }
+            return objproducto.dbiPrecio * intCantidad; 
+        }
+
+        public void mostrarDetalle() 
+        {
+            double dbiSubtotal = calcularSubtotal();
+            Console.WriteLine($"{objproducto.strNombre} - Cantidad: {intCantidad} - Subtotal: {dbiSubtotal}"); 
+        }
+    }
+}
